@@ -1,0 +1,12 @@
+assets/images/Assignment.htm
+assets/images/Assignment_files/
+node_modules/
+.next/
+dist/
+build/
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+*.pyc
