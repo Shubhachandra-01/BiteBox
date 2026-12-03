@@ -76,7 +76,8 @@
             <option value="salad">Salad</option>   
         </select><br><br>
         <hr>
-        <h2>Payment Information</h2>
+
+        <h3>Payment Information</h3>
         <input type="radio" id="credit" name="payment" value="credit" required>
         <label for="credit">Credit Card</label><br>
         <input type="radio" id="debit" name="payment" value="debit" required>
@@ -94,7 +95,13 @@
 
         <input type="checkbox" id="drink" name="extras" value="drink">
         <label for="drink">Extra Drink</label><br>
+
+        <hr>
+        <h3>Delivery Instructions</h3>
+        <textarea id="instructions" name="instructions" rows="4" cols="50" placeholder="Enter any special delivery instructions here..."></textarea><br><br>
         
+        <br><br>
+
         <input type="submit" value="Submit" name="submit">
         <input type="reset" value="Reset" name="reset">
     </form>
